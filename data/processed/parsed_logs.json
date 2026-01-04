@@ -1,0 +1,69 @@
+[
+  {
+    "process_name": "UNKNOWN",
+    "process_id": null,
+    "platform": "unknown",
+    "exception_type": "crash log at all.",
+    "signal": "UNKNOWN",
+    "crashed_thread": null,
+    "stack_depth": 0,
+    "stack_trace": [],
+    "raw_log_hash": "07156da5474413477a5be7747d807420c1157f86fdd69099cb49f62f5ad0261d",
+    "ingestion_status": "FALLBACK",
+    "ingestion_timestamp": "2026-01-03T19:12:42.180622",
+    "error_message": "This is not a crash log at all.\nJust some random text that might get fed to the system.\nNumbers: 12345\nMore random stuff here...\n\u0121\u0127\u0127\u00a9\u0186\u0189\u046b\u046f\u9fa7\u9fa8\n",
+    "app_version": null,
+    "os_version": null,
+    "device_model": null,
+    "missing_fields": [],
+    "parser_warnings": []
+  },
+  {
+    "process_name": "MyApp",
+    "process_id": 1234,
+    "platform": "ios",
+    "exception_type": "EXC_BAD_ACCESS",
+    "signal": "SIGSEGV",
+    "crashed_thread": 0,
+    "stack_depth": 4,
+    "stack_trace": [
+      "0   libsystem_kernel.dylib   0x00007fff203a33fa __pthread_kill + 10",
+      "1   MyApp                   0x0000000100abc123 -[MyClass handleError:] + 456",
+      "2   MyApp                   0x0000000100def789 main + 123",
+      "3   dyld                    0x00007fff5fc3dcc9 start + 1"
+    ],
+    "raw_log_hash": "8ce01881c9c746817e8d3a104ce3bb8d8b79a1066a22ec8c0f9b8f7c1a5b47f2",
+    "ingestion_status": "FULL_SUCCESS",
+    "ingestion_timestamp": "2026-01-03T19:12:42.180981",
+    "error_message": null,
+    "app_version": "1.2.3 (456)",
+    "os_version": "iOS 15.0",
+    "device_model": null,
+    "missing_fields": [],
+    "parser_warnings": []
+  },
+  {
+    "process_name": "Calculator",
+    "process_id": 98765,
+    "platform": "macos",
+    "exception_type": "EXC_BAD_ACCESS",
+    "signal": "SIGSEGV",
+    "crashed_thread": 0,
+    "stack_depth": 4,
+    "stack_trace": [
+      "0   libsystem_c.dylib          0x00007fff20a33fa1 strlen + 1",
+      "1   Calculator                 0x00000001004d4321 -[CalculatorView updateDisplay] + 67",
+      "2   Calculator                 0x00000001004e8912 -[CalculatorController calculate:] + 234",
+      "3   Foundation                 0x00007fff2b3e4567 __NSFireTimer + 83"
+    ],
+    "raw_log_hash": "2a65d31beeb26077805a953c2aba306b0ffa78cbfdcabef213ad7eec6550e6f1",
+    "ingestion_status": "FULL_SUCCESS",
+    "ingestion_timestamp": "2026-01-03T19:12:42.181251",
+    "error_message": "Binary: /Applications/Calculator.app/Contents/MacOS/Calculator",
+    "app_version": "10.16 (195)",
+    "os_version": "macOS 12.0",
+    "device_model": null,
+    "missing_fields": [],
+    "parser_warnings": []
+  }
+]

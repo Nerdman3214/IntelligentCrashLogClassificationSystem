@@ -1,0 +1,16 @@
+Process:               Calculator [98765]
+Path:                  /Applications/Calculator.app/Contents/MacOS/Calculator
+Identifier:            com.apple.calculator
+Version:               10.16 (195)
+
+Thread 0 Crashed:: Dispatch queue: com.apple.main-thread
+0   libsystem_c.dylib          0x00007fff20a33fa1 strlen + 1
+1   Calculator                 0x00000001004d4321 -[CalculatorView updateDisplay] + 67
+2   Calculator                 0x00000001004e8912 -[CalculatorController calculate:] + 234
+3   Foundation                 0x00007fff2b3e4567 __NSFireTimer + 83
+
+Exception Type:        EXC_BAD_ACCESS (SIGSEGV)
+Exception Codes:       KERN_INVALID_ADDRESS at 0x0000000000000000
+Termination Signal:    Segmentation fault: 11
+
+OS Version:            macOS 12.0 (21A344)

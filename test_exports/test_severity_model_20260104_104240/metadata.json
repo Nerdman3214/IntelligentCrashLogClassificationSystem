@@ -1,0 +1,22 @@
+{
+  "model_name": "test_severity_model",
+  "model_type": "severity_predictor",
+  "export_timestamp": "20260104_104240",
+  "training_config": {
+    "n_estimators": 100,
+    "max_depth": 3
+  },
+  "training_history": {},
+  "feature_names": [
+    "crash_frequency",
+    "stack_signature_diversity",
+    "device_diversity",
+    "crashed_on_launch",
+    "os_entropy",
+    "recency_score"
+  ],
+  "parent_model": null,
+  "custom_metadata": {},
+  "model_file": "model.pkl",
+  "format_version": "1.0"
+}

@@ -1,0 +1,13 @@
+Process: MyApp [1234]
+Thread 0 Crashed:
+0   libsystem_kernel.dylib   0x00007fff203a33fa __pthread_kill + 10
+1   MyApp                   0x0000000100abc123 -[MyClass handleError:] + 456
+2   MyApp                   0x0000000100def789 main + 123
+3   dyld                    0x00007fff5fc3dcc9 start + 1
+
+Exception Type: EXC_BAD_ACCESS (SIGSEGV)
+Termination Signal: Segmentation fault: 11
+Thread 0 name:  Dispatch queue: com.apple.main-thread
+Thread 0:
+Version: 1.2.3 (456)
+OS Version: iOS 15.0 (19A346)

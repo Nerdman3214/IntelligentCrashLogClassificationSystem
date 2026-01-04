@@ -1,0 +1,147 @@
+Exception Type: SIGSEGV
+Exception Message: Segmentation fault: 11
+Process: MyApp [12345]
+Path: /Applications/MyApp.app/Contents/MacOS/MyApp
+Identifier: com.example.myapp
+Version: 2.4.1
+Code Type: X86-64
+Parent Process: launchd [1]
+
+Date/Time: 2025-01-15 14:32:11.456 -0800
+OS Version: macOS 13.2 (22D49)
+
+Crashed Thread: 0
+
+Exception Codes: KERN_INVALID_ADDRESS at 0x0000000000000000
+
+Thread 0 Crashed:
+0   MyApp                     0x000000010a1b2c3d processUserInput + 125
+1   MyApp                     0x000000010a1b3f12 handleEvent + 82
+2   MyApp                     0x000000010a1c4a2b eventLoop + 891
+3   MyApp                     0x000000010a1c5d34 main + 564
+4   libdyld.dylib             0x00007fff2034a621 start + 1
+
+---
+
+Exception Type: OutOfMemoryError
+Exception Message: Java heap space
+Process: JavaApp
+Version: 1.8.0_292
+
+Date/Time: 2025-01-15 15:45:23
+Platform: Android
+
+Stack trace:
+  at java.util.ArrayList.grow(ArrayList.java:267)
+  at java.util.ArrayList.ensureExplicitCapacity(ArrayList.java:241)
+  at java.util.ArrayList.ensureCapacityInternal(ArrayList.java:233)
+  at java.util.ArrayList.add(ArrayList.java:464)
+  at com.example.app.DataProcessor.loadData(DataProcessor.java:156)
+  at com.example.app.MainActivity.onCreate(MainActivity.java:89)
+  at android.app.Activity.performCreate(Activity.java:7802)
+
+---
+
+WARNING: Low memory condition detected
+Process: BackgroundService
+Version: 3.1.0
+Date/Time: 2025-01-15 16:12:45
+Platform: iOS
+
+Memory usage: 1.8GB / 2GB
+Available memory: 200MB
+
+Stack trace:
+  at BackgroundService.processQueue() line 234
+  at BackgroundService.run() line 156
+
+---
+
+FATAL EXCEPTION: NullPointerException
+Exception Message: Attempt to invoke virtual method on null object reference
+Process: com.example.mobile
+Version: 4.2.0
+Date/Time: 2025-01-16 09:23:11
+Platform: Android
+
+Stack trace:
+  at com.example.mobile.ui.ProfileActivity.displayUser(ProfileActivity.java:245)
+  at com.example.mobile.ui.ProfileActivity.onCreate(ProfileActivity.java:98)
+  at android.app.Activity.performCreate(Activity.java:7802)
+  at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3391)
+
+---
+
+Exception Type: AssertionError
+Exception Message: Database connection should not be null
+Process: WebServer
+Version: 2.1.5
+Date/Time: 2025-01-16 10:45:00
+Platform: Linux
+
+Stack trace:
+  at com.example.server.DatabaseManager.getConnection(DatabaseManager.java:78)
+  at com.example.server.UserService.findUser(UserService.java:123)
+  at com.example.server.AuthController.login(AuthController.java:45)
+  at org.springframework.web.method.support.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:219)
+
+---
+
+INFO: Application started successfully
+Process: APIServer
+Version: 1.0.0
+Date/Time: 2025-01-16 11:00:00
+Platform: Windows
+
+Listening on port 8080
+All systems operational
+
+---
+
+Exception Type: IndexOutOfBoundsException
+Exception Message: Index 10 out of bounds for length 5
+Process: DataProcessor
+Version: 2.3.1
+Date/Time: 2025-01-16 12:15:30
+
+Stack trace:
+  at java.util.ArrayList.get(ArrayList.java:427)
+  at com.example.processor.DataHandler.processItem(DataHandler.java:189)
+  at com.example.processor.BatchProcessor.run(BatchProcessor.java:67)
+
+---
+
+MALFORMED LOG ENTRY WITHOUT PROPER STRUCTURE
+This is just some random text that doesn't follow any crash log format
+No timestamps, no stack traces, just noise
+Should be handled gracefully by the parser
+
+---
+
+Exception Type: TimeoutException
+Exception Message: Request timed out after 30 seconds
+Process: NetworkClient
+Version: 1.5.0
+Date/Time: 2025-01-16 13:30:45
+Platform: iOS
+
+Stack trace:
+  at NetworkClient.performRequest(NetworkClient.swift:156)
+  at APIClient.fetchUserData(APIClient.swift:89)
+  at ProfileViewModel.loadProfile(ProfileViewModel.swift:45)
+
+---
+
+Exception Type: StackOverflowError
+Exception Message: Stack overflow due to recursive call
+Process: Calculator
+Version: 1.2.0
+Date/Time: 2025-01-16 14:00:12
+
+Stack trace:
+  at com.example.calc.MathEngine.factorial(MathEngine.java:234)
+  at com.example.calc.MathEngine.factorial(MathEngine.java:234)
+  at com.example.calc.MathEngine.factorial(MathEngine.java:234)
+  at com.example.calc.MathEngine.factorial(MathEngine.java:234)
+  at com.example.calc.MathEngine.factorial(MathEngine.java:234)
+  [... repeated 995 more times]
